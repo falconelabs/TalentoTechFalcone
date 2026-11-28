@@ -328,3 +328,32 @@ footer {
     font-weight: 500;
     display: inline-block;
 }
+.video {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.video video {
+    display: block;
+    width: 100%;
+    height: 315px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #000;
+}
+.video-chico {
+    max-width: 350px;
+    margin: 20px auto;
+}
+
+.video-chico video {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #000;
+}
