@@ -19,14 +19,21 @@
         </div>
     </header>
 
-    <nav>
+    
+    <nav class="navbar">
         <ol>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="quienes.html">¿Quiénes somos?</a></li>
             <li><a href="productos.html">Productos</a></li>
             <li><a href="medidas.html">¿Cómo calcular un talle?</a></li>
         </ol>
+
+        <button id="abrir-carrito" class="icono-carrito" aria-label="Abrir carrito">
+            🛒
+            <span id="contador-carrito">0</span>
+        </button>
     </nav>
+
 
     <main>
 
@@ -43,6 +50,22 @@
         </nav>
 
 
+        <aside id="carrito" class="carrito">
+            <div class="carrito-header">
+                <h2>Mi carrito</h2>
+                <button id="cerrar-carrito" aria-label="Cerrar carrito">✕</button>
+            </div>
+
+            <div id="lista-carrito">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <div class="carrito-footer">
+                <p>Total: $<span id="total-carrito">0</span></p>
+            </div>
+        </aside>
+
+
         <!-- SECCIÓN ANILLOS -->
         <section id="anillos">
             <h2>Anillos</h2>
@@ -54,6 +77,7 @@
                     <h3>Anillo Motociclista</h3>
                     <p>Anillo de diseño personalizado para tu motoclub.</p>
                     <p>$250.000</p>
+                    <button type="button" class="agregar-carrito" data-id="anillo-01" data-nombre="Anillo Motociclista" data-precio="250000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -61,6 +85,7 @@
                     <h3>Anillo Iron Maiden Esfinge</h3>
                     <p>Diseño único en el mercado.</p>
                     <p>$220.000</p>
+                    <button type="button" class="agregar-carrito" data-id="anillo-02" data-nombre="Anillo Iron Maiden Esfinge" data-precio="220000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -68,6 +93,7 @@
                     <h3>Anillo Megadeth Rattlehead</h3>
                     <p>Diseño exclusivo para fanáticos.</p>
                     <p>$200.000</p>
+                    <button type="button" class="agregar-carrito" data-id="anillo-03" data-nombre="Anillo Megadeth Rattlehead" data-precio="200000">Agregar al carrito</button>
                 </article>
 
             </div>
@@ -85,6 +111,7 @@
                     <h3>Dije Angus Young</h3>
                     <p>Delicado dije en forma del mitíco guitarrista de ACDC.</p>
                     <p>$110.000</p>
+                    <button type="button" class="agregar-carrito" data-id="dije-01" data-nombre="Dije Angus Young" data-precio="110000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -92,6 +119,7 @@
                     <h3>Dije Painkiller</h3>
                     <p>Gran dije para conmemorar un gran disco.</p>
                     <p>$140.000</p>
+                    <button type="button" class="agregar-carrito" data-id="dije-02" data-nombre="Dije Painkiller" data-precio="140000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -99,6 +127,7 @@
                     <h3>Dije Arte Infernal</h3>
                     <p>Un detalle especial para regalar y regalarte.</p>
                     <p>$40.000</p>
+                    <button type="button" class="agregar-carrito" data-id="dije-03" data-nombre="Dije Arte Infernal" data-precio="40000">Agregar al carrito</button>
                 </article>
 
             </div>
@@ -116,6 +145,7 @@
                     <h3>Cadena fina</h3>
                     <p>Cadena delicada y elegante.</p>
                     <p>$45.000</p>
+                    <button type="button" class="agregar-carrito" data-id="cadena-01" data-nombre="Cadena fina" data-precio="45000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -123,6 +153,7 @@
                     <h3>Cadena clásica</h3>
                     <p>Un diseño tradicional para cualquier ocasión.</p>
                     <p>$60.000</p>
+                    <button type="button" class="agregar-carrito" data-id="cadena-02" data-nombre="Cadena clásica" data-precio="60000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -130,6 +161,7 @@
                     <h3>Cadena moderna</h3>
                     <p>Diseño moderno y versátil.</p>
                     <p>$70.000</p>
+                    <button type="button" class="agregar-carrito" data-id="cadena-03" data-nombre="Cadena moderna" data-precio="70000">Agregar al carrito</button>
                 </article>
 
             </div>
@@ -147,6 +179,7 @@
                     <h3>Pulsera delicada</h3>
                     <p>Diseño fino y elegante.</p>
                     <p>$40.000</p>
+                    <button type="button" class="agregar-carrito" data-id="pulsera-01" data-nombre="Pulsera delicada" data-precio="40000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -154,6 +187,7 @@
                     <h3>Pulsera clásica</h3>
                     <p>Una pieza ideal para todos los días.</p>
                     <p>$50.000</p>
+                    <button type="button" class="agregar-carrito" data-id="pulsera-02" data-nombre="Pulsera clásica" data-precio="50000">Agregar al carrito</button>
                 </article>
 
                 <article class="card">
@@ -161,6 +195,7 @@
                     <h3>Pulsera moderna</h3>
                     <p>Diseño moderno y original.</p>
                     <p>$55.000</p>
+                    <button type="button" class="agregar-carrito" data-id="pulsera-03" data-nombre="Pulsera moderna" data-precio="55000">Agregar al carrito</button>
                 </article>
 
             </div>
