@@ -130,7 +130,7 @@ footer {
     font-size: 0.9rem;
 }
 /* =========================
-   QUIÉNES SOMOS
+   ¿QUIÉNES SOMOS?
    ========================= */
 #historia,
 #valores {
@@ -170,6 +170,92 @@ footer {
     line-height: 1.6;
     margin: 0.8rem 0;
 }
+
+/* FORMULARIO DE CONTACTO */
+
+#contacto {
+    width: 90%;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid #ccc;
+    border-radius: 0.8rem;
+    text-align: center;
+}
+
+#contacto h2 {
+    margin-bottom: 1rem;
+}
+
+#contacto p {
+    margin: 0.8rem 0;
+}
+
+.contacto-email a {
+    text-decoration: underline;
+}
+
+#form-contacto {
+    max-width: 600px;
+    margin: 1.5rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+#form-contacto label {
+    font-weight: bold;
+}
+
+#form-contacto textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #999;
+    border-radius: 0.5rem;
+    background-color: #111;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+#form-contacto textarea::placeholder {
+    color: #aaa;
+}
+
+#form-contacto button {
+    align-self: center;
+    padding: 0.8rem 1.8rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    background-color: transparent;
+    color: whitesmoke;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#form-contacto button:hover {
+    background-color: #333;
+}
+
+
+#form-contacto input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #999;
+    border-radius: 0.5rem;
+    background-color: #111;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+#form-contacto input::placeholder {
+    color: #aaa;
+}
+
+
 /* =========================
    CARDS
    ========================= */
