@@ -419,70 +419,95 @@ footer {
 /* =========================
    INDEX
    ========================= */
-.index-banner,
-.index-presentacion,
-.index-imagen,
-.index-destacados,
-.index-banner-final {
+
+/* Contenedor común */
+.banner,
+#destacados,
+.banner-final {
     width: 90%;
+    max-width: 75rem;
     margin: 2rem auto;
     border: 1px solid #ccc;
     border-radius: 0.8rem;
     overflow: hidden;
 }
+
 /* Banner principal */
-.index-banner {
+.banner {
+    position: relative;
     text-align: center;
 }
+
 .banner img {
+    display: block;
     width: 100%;
     height: 25rem;
     object-fit: cover;
-    display: block;
 }
-.index-banner div {
+
+.banner-texto {
     padding: 1.5rem;
 }
-/* Presentación */
-.index-presentacion {
-    padding: 1.5rem;
-    text-align: center;
-}
-.index-presentacion h2 {
-    margin-top: 0;
-}
-.index-presentacion p {
-    margin: 1rem 0 1.5rem;
-}
-/* Imagen intermedia */
-.index-imagen img {
-    width: 100%;
-    height: 18rem;
-    object-fit: cover;
-    display: block;
-}
+
 /* Productos destacados */
-.index-destacados {
+#destacados {
     padding: 1.5rem;
 }
-.index-destacados h2 {
+
+#destacados h2 {
     text-align: center;
-    margin-top: 0;
     margin-bottom: 2rem;
 }
-/* Banner final */
-.index-banner-final {
+
+/* Tarjetas */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 15rem;
+    max-width: 20rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 0.8rem;
     text-align: center;
 }
-.index-banner-final img {
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 15rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.card h3 {
+    margin: 1rem 0 0.5rem;
+}
+
+.card p {
+    margin: 0.5rem 0 1rem;
+}
+
+/* Banner final */
+.banner-final {
+    text-align: center;
+}
+
+.banner-final img {
+    display: block;
     width: 100%;
     height: 18rem;
     object-fit: cover;
-    display: block;
 }
-.index-banner-final div {
+
+.banner-final div {
     padding: 1.5rem;
 }
+
 /* =========================
    ENLACES / BOTONES
    ========================= */
